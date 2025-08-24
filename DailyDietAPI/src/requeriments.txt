@@ -1,0 +1,2 @@
+Flask==Flask 2.3.x
+Flask-SQLAlchemy==3.1.1
